@@ -1,0 +1,36 @@
+/* Background */
+body {
+  background: linear-gradient(135deg, #89f7fe,#ffe4c4);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Calculator Box */
+.calculator {
+  width: 360px;
+  background: #1f1f2e;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Display */
+.display {
+  background: #2c2c3d;
+  color: #f9f9f9;
+  font-size: 2.2rem;
+  padding: 20px;
+  text-align: right;
+  min-height: 80px;
+  border-bottom: 2px solid #444;
+  letter-spacing: 1px;
+}
+
+/* Button Tweaks */
+button {
+  font-size: 1.3rem !important;
+  padding: 18px !important;
+  border-radius: 10px !important;
+}
+
+button:active {
+  transform: scale(0.95);
+}
